@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "CpB4kaQhpuOD8SdvnckmohTc/iBV2FiG63NMwGVyMYU=",
+  "Source": "CafePOS.API",
+  "BasePath": "_content/CafePOS.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

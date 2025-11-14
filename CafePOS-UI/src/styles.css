@@ -1,0 +1,131 @@
+:root {
+  --bg: #f9f5f1;
+  --card: #ffffff;
+  --text: #2c2c2c;
+  --accent: #b08968;
+  --muted: #8c6d4f;
+  --border: #e4d7c7;
+}
+
+/* 🔧 Reset global */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Poppins', Arial, sans-serif;
+  font-size: 14px; /* ✅ plus petit sur desktop */
+  line-height: 1.4;
+}
+
+/* 🔹 Header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+.header .brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.header img { height: 32px; }
+.header h1 { font-size: 16px; margin: 0; color: var(--accent); }
+
+/* 🔹 Conteneur global */
+.container { 
+  padding: 15px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* 🔹 Cartes */
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+/* 🔹 Boutons */
+.btn {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s, transform 0.1s;
+  font-size: 14px;
+}
+.btn:hover { background: var(--muted); transform: scale(1.02); }
+
+/* 🔹 Inputs */
+.input, textarea {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--text);
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+/* 🔹 Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  font-size: 13px;
+}
+th, td {
+  border-bottom: 1px solid var(--border);
+  padding: 8px 6px;
+  text-align: left;
+}
+th {
+  background-color: #fdfbf9;
+  font-weight: 600;
+}
+
+/* 🔹 Catégories */
+.category {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+  transition: transform 0.2s;
+  font-size: 13px;
+}
+.category:hover { transform: scale(1.03); }
+
+/* 🔹 Grille plus compacte */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); /* ✅ plus petit qu'avant */
+  gap: 12px;
+}
+
+/* 🔹 Media Queries */
+@media (max-width: 1024px) {
+  body { font-size: 13px; }
+  .grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+  .header img { height: 28px; }
+  .card { padding: 10px; }
+}
+
+@media (max-width: 768px) {
+  .container { padding: 10px; }
+  .grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+  .btn { padding: 6px 10px; font-size: 13px; }
+}
